@@ -1,0 +1,60 @@
+ /* Global CSS variabels + overwrite Bootstrap variabels comes here */
+
+ :root {
+  /* rood- colors */
+   --rood--25: #f9efeb;
+   --rood--50: #f2dfd8;
+   --rood--100: #e5bfb1;
+   --rood--200: #d99e89;
+   --rood--300: #cc7e62;
+   --rood--400: rgb(191, 94, 59);
+   --rood--500: #ac5535;
+   --rood--600: #994b2f;
+   --rood--700: #864229;
+   --rood--800: #733823;
+   --rood--900: #602f1e;
+   --rood--950: #4c2618;
+
+   /* groen colors */
+   --groen-25: #f3f3ed;
+   --groen-50: #e7e6db;
+   --groen-100: #cfcdb7;
+   --groen-200: #b8b593;
+   --groen-300: #a09c6f;
+   --groen-400: #88834b;
+   --groen-500: #7a7644;
+   --groen-600: #6d693c;
+   --groen-700: #5f5c35;
+   --groen-800: #524f2d;
+   --groen-900: #444226;
+   --groen-950: #36341e;
+
+   /* geel colors */
+   --geel-25: #fefdf7;
+   --geel-50: #fefbef;
+   --geel-100: #fdf8e0;
+   --geel-200: #fbf4d0;
+   --geel-300: #faf1c1;
+   --geel-400: #f9edb1;
+   --geel-500: #e0d59f;
+   --geel-600: #c7be8e;
+   --geel-700: #aea67c;
+   --geel-800: #958e6a;
+   --geel-900: #7d7759;
+   --geel-950: #645f47;
+
+   /* beige colors */
+  --beige-25: #fbf9f5;
+  --beige-50: #f7f3eb;
+  --beige-100: #eee6d7;
+  --beige-200: #e6dac3;
+  --beige-300: #ddcdaf;
+  --beige-400: #d5c19b;
+  --beige-500: #c0ae8c;
+  --beige-600: #aa9a7c;
+  --beige-700: #95876d;
+  --beige-800: #80745d;
+  --beige-900: #6b614e;
+  --beige-950: #554d3e;
+
+ }

@@ -1,0 +1,170 @@
+.carousel-inner{
+    border-radius: 50px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.carousel-item{
+    border: none !important;
+    .carousel-caption{
+        border-radius: 30px;
+        padding: 10px;
+        h5{
+            color: white;
+        }
+        p{
+            color: white;
+        }
+    }
+}
+
+.room1, .room2, .room3{
+    margin-bottom: 200px !important;
+}
+
+.room4{
+    margin-bottom: 100px !important;
+}
+
+.roomtext{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-top: 5px solid var(--rood--400);
+    border-bottom: 5px solid var(--rood--400);
+    a{
+        display: block;
+        text-decoration: none;
+        color: white;
+        padding: 7px;
+        border-radius: 7px;
+        border-top: 5px solid var(--rood--400);
+        border-bottom: 5px solid var(--rood--400);
+        background-color: var(--rood--400);
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        width: 100px;
+        text-align: center;
+        margin-top: 35px;
+
+        &:hover{
+            border-top: 5px solid var(--rood--400);
+            border-bottom: 5px solid var(--rood--400);
+            background-color: var(--beige-200);
+            color: var(--rood--400);
+        }
+
+        &:active{
+            box-shadow: rgba(0, 0, 0, 0.24) 0 0 0;
+            background-color: var(--groen-700);
+        }
+    }
+
+    h5{
+        text-align: center;
+        color: var(--groen-800);
+    }
+
+}
+
+.intro{
+    margin-bottom: 160px !important;
+    margin-top: 160px !important;
+}
+
+.content{
+    padding-top: 20px;
+}
+
+.booking, .personalia, .extra, .messagefield{
+    border: 5px solid var(--rood--400);
+    border-radius: 10px;
+    padding: 50px;
+    padding-top: 5px;
+    margin-bottom: 20px;
+    margin-left: 4%;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--groen-600);
+    font-weight: 500;
+
+}
+
+legend{
+    width: 100%;
+    text-align: center;
+    color: var(--groen-800);
+}
+
+.extra, .messagefield{
+    width: 100%;
+    legend{
+        display: inline-block;
+        padding-top: 30px;
+        line-height: 40px;
+        padding-bottom: 30px;
+    }
+}
+
+.smalltitle{
+    display: inline-block;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 3rem;
+    line-height: 2rem;
+    text-align: left;
+}
+
+
+.required::after {
+    content: "*";
+    color: var(--rood--400);
+    margin-left: 4px;
+}
+
+.messagefield{
+    margin-top: 20px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+    width: 100%;
+    border: 5px solid var(--rood--400);
+    border-radius: 10px;
+}
+
+input, select{
+    margin-bottom: 20px;
+}
+
+button[type="submit"] {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 7px;
+    border-radius: 7px;
+    border: none;
+    border-top: 5px solid var(--rood--400);
+    border-bottom: 5px solid var(--rood--400);
+    background-color: var(--rood--400);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    width: 200px;
+    margin-top: 35px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+
+    &:hover{
+        border-top: 5px solid var(--rood--400);
+        border-bottom: 5px solid var(--rood--400);
+        background-color: var(--beige-200);
+        color: var(--rood--400);
+    }
+
+    &:active{
+        box-shadow: rgba(0, 0, 0, 0.24) 0 0 0;
+        background-color: var(--groen-700);
+    }
+}

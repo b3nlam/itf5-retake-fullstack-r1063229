@@ -1,0 +1,183 @@
+@import "bootstrap.min.css";
+@import "global_vars.css";
+/* Import student CSS files here */
+@import "../../student1/css/student1.css";
+@import "../../student2/css/student2.css";
+@import "../../student4/css/student4.css";
+@import "../../student3/css/student3.css";
+
+@import url("https://use.typekit.net/rzn8ojx.css");
+@import url("https://use.typekit.net/rzn8ojx.css");
+
+p, label{
+    font-family: Tasman, Verdana, Geneva, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, legend{
+    font-family: Quayside, Verdana, Geneva, sans-serif;
+    font-size: 3rem;
+}
+h3{
+    font-family: Quayside, Verdana, Geneva, sans-serif;
+    font-size: 2rem;
+}
+h4{
+    font-family: Quayside, Verdana, Geneva, sans-serif;
+    font-size: 1.5rem;
+}
+
+*::selection{
+    color: var(--beige-200);
+    background-color: var(--groen-500);
+}
+
+
+.navbar {
+    --bs-navbar-padding-x: 0;
+    --bs-navbar-padding-y: 0.5rem;
+    --bs-navbar-hover-color: rgba(var(--bs-emphasis-color-rgb), 0.8);
+    --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+    --bs-navbar-active-color: rgba(var(--rood--300), 1);
+    --bs-navbar-brand-padding-y: 0.3125rem;
+    --bs-navbar-brand-margin-end: 1rem;
+    --bs-navbar-brand-font-size: 1.25rem;
+    --bs-navbar-brand-color: rgba(var(--bs-emphasis-color-rgb), 1);
+    --bs-navbar-brand-hover-color: rgba(var(--bs-emphasis-color-rgb), 1);
+    --bs-navbar-nav-link-padding-x: 0.5rem;
+    --bs-navbar-toggler-padding-y: 0.25rem;
+    --bs-navbar-toggler-padding-x: 0.75rem;
+    --bs-navbar-toggler-font-size: 1.25rem;
+    --bs-navbar-toggler-border-color: rgba(var(--bs-emphasis-color-rgb), 0.15);
+    --bs-navbar-toggler-border-radius: var(--bs-border-radius);
+    --bs-navbar-toggler-focus-width: 0.25rem;
+    --bs-navbar-toggler-transition: box-shadow 0.15s ease-in-out;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x);
+    background-color: var(--groen-800);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+#brandimg {
+    width: 70px;
+    border-radius: 30px;
+}
+
+.nav-link {
+    display: block;
+    padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+    font-weight: var(--bs-nav-link-font-weight);
+    color: var(--beige-200);
+    text-decoration: none;
+    background: 0 0;
+    border: 0;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out;
+
+    &:hover, &:focus {
+        color: var(--rood--400);
+    }
+
+    &:active {
+        color: var(--rood--400) !important;
+        border-top: 3px solid var(--rood--400);
+        border-bottom: 3px solid var(--rood--400);
+    }
+
+    &.show {
+        color: var(--rood--400) !important;
+        border-top: 3px solid var(--rood--400);
+        border-bottom: 3px solid var(--rood--400);
+    }
+}
+
+.dropdown-menu {
+    background-color: var(--groen-700);
+    border: 3px solid var(--groen-800);
+
+    .dropdown-item {
+        color: var(--beige-200);
+
+        &:hover {
+            color: var(--rood--400);
+            background-color: var(--groen-800);
+        }
+    }
+}
+
+.active {
+    color: var(--rood--400) !important;
+    border-top: 3px solid var(--rood--400);
+    border-bottom: 3px solid var(--rood--400);
+
+}
+
+
+body {
+    background-color: var(--beige-100);
+}
+
+#landingimg {
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 40px;
+    border-radius: 40px;
+    border: 7px solid var(--groen-600);
+}
+
+.intro {
+    width: 75%;
+    margin-left: 12.5%;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-top: 5px solid var(--rood--400);
+    border-bottom: 5px solid var(--rood--400);
+
+    h1 {
+        text-align: center;
+    }
+}
+
+.totop {
+    width: 50px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+
+    img {
+        width: 100%;
+    }
+}
+
+footer {
+    color: var(--beige-200);
+    background-color: var(--groen-800);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    p, a {
+        display: block;
+        width: 250px;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+        text-decoration: none;
+        color: var(--beige-200);
+
+        &:hover {
+            text-decoration: underline;
+        }
+
+        &:active {
+            color: var(--rood--400);
+        }
+    }
+}

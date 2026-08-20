@@ -1,0 +1,203 @@
+<!doctype html>
+<!-- Name: Jonas Verswijvel
+    Class: 1ITF05
+    R-number: r1092491
+     -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../common/css/main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-navbar">
+    <div class="container-fluid">
+        <nav class="navbar">
+            <div class="container brand-container">
+                <a class="navbar-brand" href="#">
+                    <img alt="Cozy Stay" id="brandimg" src="../Cozy%20stay.png">
+                </a>
+            </div>
+        </nav>
+        <button aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler"
+                data-bs-target="#navbarNavDropdown" data-bs-toggle="collapse" type="button">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a aria-current="page" class="nav-link" href="../index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="/student1/student1page2.html">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="../student2/student2page1.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../student2/student2page2.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../student3/student3page2.html">Breakfast &amp; Dining</a>
+                </li>
+                <li class="nav-item dropdown active">
+                    <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#"
+                       role="button">
+                        Rooms
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="../student4/student4page2.html">View Rooms</a></li>
+                        <li><a class="dropdown-item " href="../student4/student4page1.html">Booking</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#"
+                       role="button">
+                        Location
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/student1/student1page1.html">View Location</a></li>
+                        <li><a class="dropdown-item" href="/student3/student3page1.html">Local Attractions</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class=" content">
+    <form action="https://it-fact.be/form.php" method="post">
+
+    <div class="row">
+        <div class="personalia col-lg-3 col-md-5 col-sm-11">
+            <fieldset><legend>- Personalia -</legend>
+                <label for="firstname" class="required">Firstname :</label>
+                <input id="firstname" type="text" name="firstname" placeholder="John" required>
+
+                <label for="lastname" class="required">Lastname :</label>
+                <input id="lastname" type="text" name="lastname" placeholder="Doe" required>
+
+                <label for="email" class="required">email :</label>
+                <input id="email" type="email" name="email" placeholder="johndoe@example.com" required>
+
+                <label for="phonenumber" class="required">Phonenumber :</label>
+                <input id="phonenumber" type="tel" name="phonenumber" placeholder="+32 471 23 45 67" required>
+
+
+                <div id="contact">
+                    <label class="required">Preferred Contact Method: </label>
+                    <label>
+                        <input type="radio" name="contact-preference" value="email" checked>
+                        Email
+                    </label>
+                    <label>
+                        <input type="radio" name="contact-preference" value="phone">
+                        Phone
+                    </label>
+                </div>
+            </fieldset>
+        </div>
+
+
+        <div class="booking col-lg-3 col-md-5 col-sm-11 offset-1 offset-sm-0">
+            <fieldset><legend>- Booking -</legend>
+                <label for="nop" class="required">Number of people :</label>
+                <input id="nop" type="number" name="nop" placeholder="" step="1">
+
+                <label for="room" class="required">Choose your accomodation: </label>
+                <select name="room" id="room">
+                    <option value="none" selected></option>
+                    <option value="suite">The Blencathra Suite</option>
+                    <option value="wanderer">The Wanderer’s Rest</option>
+                    <option value="snug">The Glenderaterra Snug</option>
+                    <option value="family">The Fellside Meadow</option>
+                </select>
+
+                <label for="nights" class="required">Nights to book: </label>
+                <input id="nights" type="number" name="nights" placeholder="" step="1">
+
+                <fieldset class="fooddrinks"> <legend class="smalltitle">Dinner & Breakfast</legend>
+                    <div>
+                        <label>Choose your menu: </label>
+                        <div>
+                            <label>
+                                <input type="checkbox" name="menu" value="breakfast">
+                                Breakfast buffet
+                            </label>
+                            <label>
+                                <input type="checkbox" name="menu" value="dinner">
+                                Dinner buffet
+                            </label>
+                        </div>
+                    </div>
+
+                </fieldset>
+
+            </fieldset>
+        </div>
+
+        <div class="col-lg-3 col-md-11 col-sm-11 p-0">
+            <div class="extra">
+                <fieldset> <legend>Extra Services & Packages</legend>
+                    <div>
+                        <label>Choose your extra's: </label>
+                        <div>
+                            <label>
+                                <input type="checkbox" name="extra" value="Afternoon Tea">
+                                Afternoon Tea
+                            </label>
+                            <label>
+                                <input type="checkbox" name="extra" value="Explorer’s Picnic">
+                                Explorer’s Picnic
+                            </label>
+                            <label>
+                                <input type="checkbox" name="extra" value="Late Check-out">
+                                Late Check-out
+                            </label>
+                        </div>
+                    </div>
+                </fieldset>
+            </div>
+
+            <div class="messagefield">
+                <fieldset> <legend>Message for our team</legend>
+                    <label for="message"></label>
+                    <textarea id="message" name="message" placeholder="Your message here..."></textarea>
+                </fieldset>
+            </div>
+        </div>
+
+
+    </div>
+        <button type="submit">Book Now</button>
+    </form>
+
+    <div class="totop">
+        <a href="../index.html">
+            <img src="../cozy%20stay%20svg.svg" alt="">
+        </a>
+    </div>
+</div>
+<footer>
+    <div class="container ">
+        <div class="row">
+            <div>
+                <a href="https://www.thomasmore.be/">&copyThomasMore LN, SD, MB, JV</a>
+            </div>
+        </div>
+
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

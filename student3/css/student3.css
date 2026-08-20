@@ -1,0 +1,68 @@
+
+.card{
+    background-color: var(--beige-200);
+    color: var(--groen-600);
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    border-color:var(--beige-100);
+    border-radius: 20px;}
+.card-body{
+    border-top: 5px solid var(--rood--400);
+    border-bottom: 5px solid var(--rood--400);
+}
+p{
+    color: black;}
+.info{
+    display: inline-block;
+    margin-left: 20px ;
+}
+
+.card-body-tekst{
+    margin-top: 92px;
+}
+
+.address{
+    text-align: center;
+    color:var(--rood--800)}
+
+.local{
+    width:100%;
+    img{
+        width: 100%;
+        margin-bottom: 0;
+        padding: 0;
+        clip-path: polygon(47% 0, 100% 0, 100% 50%, 90% 60%, 10% 60%, 0 50%, 0 0);
+    }
+}
+
+.breakfast{
+    width:100%;
+    img{
+        width: 100%;
+        margin-bottom: 0;
+        clip-path: polygon(47% 0, 100% 0, 100% 50%, 90% 60%, 10% 60%, 0 50%, 0 0);
+    }
+
+}
+.localAttractions{
+    margin-top: -70px !important;
+}
+
+.breakfastDining{
+    margin-top: 0 !important;
+    margin-bottom: 130px !important;
+}
+.breakfastDiningcard{
+    width: 75%;
+    text-align:center;
+
+}
+
+.opening{
+    color:var(--rood--800)
+}
+
+
