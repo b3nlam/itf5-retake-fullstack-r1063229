@@ -50,26 +50,55 @@
     margin-bottom: 0.5rem;
 }
 
-#weather-box {
+/* --- Bootstrap: generic .card (Review form + Maps card) --- */
+.card:not(.card-about-us) {
+    background-color: var(--beige-50);
+    border: 2px solid var(--groen-700);
+    border-radius: 12px;
+
+    .card-body {
+        color: var(--groen-950);
+    }
+}
+
+/* --- Bootstrap: form controls (Review form) --- */
+.form-label {
+    color: var(--groen-800);
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    border: 2px solid var(--groen-600);
+    background-color: var(--beige-50);
+
+    &:focus {
+        border-color: var(--rood--400);
+        box-shadow: 0 0 0 0.25rem rgba(191, 94, 59, 0.25);
+        background-color: var(--beige-25);
+    }
+}
+
+#weather-box, #forecast-box {
     background-color: var(--beige-200);
     border: 3px solid var(--groen-700);
     border-radius: 16px;
-}
 
-#weather-box .card-title {
-    color: var(--groen-900);
-    font-size: 1.8rem;
-}
+    .card-title {
+        color: var(--groen-900);
+        font-size: 1.8rem;
+    }
 
-#weather-box .card-text {
-    color: var(--groen-950);
-    font-size: 1.2rem;
-}
+    .card-text {
+        color: var(--groen-950);
+        font-size: 1.2rem;
+    }
 
-#weather-box:hover {
-    transform: translateY(-3px);
-    transition: 0.25s ease;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.18);
+    &:hover {
+        transform: translateY(-3px);
+        transition: 0.25s ease;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.18);
+    }
 }
 
 .location-hero {
@@ -93,61 +122,48 @@ img.img-fluid {
     box-shadow: 0 8px 18px rgba(0,0,0,0.12);
 }
 
-#weather-box {
-    background-color: var(--beige-200);
-    border: 3px solid var(--groen-700);
-    border-radius: 16px;
-}
-
-#weather-box .card-title {
-    color: var(--groen-900);
-    font-size: 1.8rem;
-}
-
-#weather-box .card-text {
-    color: var(--groen-950);
-    font-size: 1.2rem;
-}
-
-#weather-box, #forecast-box {
-    background-color: var(--beige-200);
-    border: 3px solid var(--groen-700);
-    border-radius: 16px;
-}
-
 .forecast-card {
     background-color: var(--beige-100);
     border: 2px solid var(--groen-600);
     text-align: center;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    h5 {
+        color: var(--groen-900);
+        font-size: 1.1rem;
+    }
+
+    img {
+        width: 50px;
+    }
 }
 
-.forecast-card h5 {
-    color: var(--groen-900);
-    font-size: 1.1rem;
-}
+/* --- Bootstrap: review carousel --- */
+#reviewCarousel {
+    .carousel-item {
+        background-color: var(--beige-200);
+        border: 3px solid var(--groen-700);
+        border-radius: 18px;
+        padding: 2rem;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
 
-.forecast-card img {
-    width: 50px;
-}
+    h5 {
+        color: var(--groen-900);
+    }
 
-#reviewCarousel .carousel-item {
-    background-color: var(--beige-200);
-    border: 3px solid var(--groen-700);
-    border-radius: 18px;
-    padding: 2rem;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-}
+    p {
+        color: var(--groen-950);
+        font-size: 1.1rem;
+    }
 
-#reviewCarousel h5 {
-    color: var(--groen-900);
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        background-color: var(--groen-800);
+        border-radius: 50%;
+        padding: 18px;
+    }
 }
-
-#reviewCarousel p {
-    color: var(--groen-950);
-    font-size: 1.1rem;
-}
-
 
 .review-item {
     background-color: var(--beige-200);
@@ -157,16 +173,16 @@ img.img-fluid {
     margin-bottom: 1rem;
     box-shadow: 0 6px 14px rgba(0,0,0,0.15);
     animation: fadeIn 0.4s ease;
-}
 
-.review-item h6 {
-    color: var(--groen-900);
-    font-size: 1.2rem;
-}
+    h6 {
+        color: var(--groen-900);
+        font-size: 1.2rem;
+    }
 
-.review-item p {
-    font-size: 1.05rem;
-    margin-top: 0.5rem;
+    p {
+        font-size: 1.05rem;
+        margin-top: 0.5rem;
+    }
 }
 
 @keyframes fadeIn {
@@ -181,10 +197,10 @@ img.img-fluid {
 
 #star-rating span {
     transition: transform 0.2s;
-}
 
-#star-rating span:hover {
-    transform: scale(1.3);
+    &:hover {
+        transform: scale(1.3);
+    }
 }
 
 @media (max-width: 768px) {
@@ -226,12 +242,12 @@ img.img-fluid {
     .card-about-us {
         width: 100% !important;
         margin: 0 auto 2rem auto;
-    }
 
-    .card-about-us img {
-        width: 100%;
-        height: auto;
-        object-fit: cover;
+        img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
     }
 
     .offset-sm-3 {
